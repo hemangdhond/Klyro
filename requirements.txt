@@ -1,0 +1,5 @@
+pyperclip==1.11.0
+plyer==2.1.0
+scikit-learn==1.9.1
+numpy==2.5.4
+streamlit==1.65.0
